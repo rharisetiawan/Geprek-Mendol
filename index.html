@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayam Geprek Mas Mendol</title>
+    <style>
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            margin: 0; 
+            padding: 0; 
+            background-color: #f4f4f9; 
+            color: #333; 
+        }
+        header { 
+            background-color: #ffcc00; 
+            padding: 30px 20px; 
+            text-align: center; 
+            border-bottom: 6px solid #d32f2f; 
+        }
+        h1 { 
+            color: #d32f2f; 
+            margin: 0; 
+            font-size: 2.5em; 
+            text-transform: uppercase;
+            font-weight: 900;
+        }
+        .subtitle { 
+            font-size: 1.2em; 
+            font-weight: bold; 
+            margin-top: 10px;
+            color: #444;
+        }
+        .container { 
+            max-width: 600px; 
+            margin: 20px auto; 
+            padding: 20px; 
+            background: white; 
+            border-radius: 12px; 
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1); 
+        }
+        .menu-section { 
+            margin-bottom: 30px; 
+        }
+        h2 {
+            color: #d32f2f;
+            border-bottom: 3px solid #ffcc00;
+            padding-bottom: 8px;
+            margin-bottom: 20px;
+            font-size: 1.5em;
+        }
+        .menu-card {
+            border: 1px solid #eee;
+            border-radius: 10px;
+            padding: 15px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        .menu-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        .item-name {
+            font-size: 1.3em;
+            font-weight: bold;
+            color: #222;
+        }
+        .price { 
+            font-weight: bold; 
+            color: white;
+            background-color: #d32f2f;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 1.1em;
+        }
+        .item-desc {
+            font-size: 0.95em;
+            color: #666;
+            margin-bottom: 15px;
+            line-height: 1.4;
+        }
+        .image-gallery {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+        .image-gallery img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        .single-image img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        .wa-section {
+            text-align: center;
+            background-color: #fff9e6;
+            padding: 25px 20px;
+            border-radius: 10px;
+            border: 1px dashed #ffcc00;
+        }
+        .wa-section p {
+            font-size: 1.1em;
+            color: #555;
+            margin-bottom: 20px;
+        }
+        .wa-button { 
+            display: inline-block; 
+            width: 90%; 
+            max-width: 300px; 
+            padding: 15px; 
+            background-color: #25D366; 
+            color: white; 
+            text-align: center; 
+            text-decoration: none; 
+            font-size: 1.3em; 
+            font-weight: bold; 
+            border-radius: 50px; 
+            box-shadow: 0 4px 6px rgba(37, 211, 102, 0.3);
+            transition: all 0.3s ease;
+        }
+        .wa-button:hover { 
+            background-color: #1ebd5a;
+            transform: translateY(-2px);
+        }
+        .footer { 
+            text-align: center; 
+            margin-top: 20px; 
+            padding-bottom: 20px;
+            font-size: 0.9em; 
+            color: #999; 
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Mas Mendol</h1>
+    <div class="subtitle">Ayam Geprek & Ayam Crispy Spesial</div>
+</header>
+
+<div class="container">
+    <div class="menu-section">
+        <h2>Menu Andalan</h2>
+        
+        <div class="menu-card">
+            <div class="menu-header">
+                <span class="item-name">Ayam + Nasi</span>
+                <span class="price">10 Ribu</span>
+            </div>
+            <div class="item-desc">Paket hemat kenyang! Nasi hangat dipadu dengan ayam crispy yang digeprek hancur bersama sambal bawang pedas mantap.</div>
+            
+            <!-- Replace the src with your actual image file names if they are different -->
+            <div class="image-gallery">
+                <img src="e8e26cf4-c838-4691-b5f7-25f780b97bc8.jpg" alt="Ayam Crispy">
+                <img src="f84a3af5-0f2b-4a81-aa9c-e5a342aafb5a.jpg" alt="Sambal Bawang">
+            </div>
+        </div>
+
+        <div class="menu-card">
+            <div class="menu-header">
+                <span class="item-name">Lele Crispy (Menu Baru)</span>
+                <span class="price">Tanya WA</span>
+            </div>
+            <div class="item-desc">Lele segar digoreng super renyah. Sangat cocok dinikmati dengan nasi hangat dan ekstra sambal bawang.</div>
+        </div>
+    </div>
+
+    <div class="wa-section">
+        <h2>Pesan Sekarang!</h2>
+        <p>Lapar? Langsung klik tombol di bawah untuk pesan lewat WhatsApp. Kami segera siapkan pesananmu yang hangat dan pedas.</p>
+        <a href="https://wa.me/6283875077099?text=Halo%20Mas%20Mendol,%20saya%20mau%20pesan%20Ayam%20Gepreknya." class="wa-button" target="_blank">Chat WhatsApp Sekarang</a>
+    </div>
+</div>
+
+<div class="footer">
+    <p>&copy; 2026 Mas Mendol. All rights reserved.</p>
+</div>
+
+</body>
+</html>
